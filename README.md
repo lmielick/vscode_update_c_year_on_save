@@ -20,3 +20,11 @@ Open this folder in VS Code and press F5.
 ## Test
 
     node --test test/*.test.js
+
+## Package
+
+    ./scripts/package.sh
+
+Needs Node 22 or newer with corepack.
+
+Install the result with `code --install-extension update-copyright-year-on-save-0.0.1.vsix`.

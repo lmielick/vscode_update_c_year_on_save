@@ -4,10 +4,16 @@
   "description": "Updates the copyright year in the file header when the file is saved.",
   "version": "0.0.1",
   "publisher": "lm1",
-  "engines": { "vscode": "^1.75.0" },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
   "main": "./extension.js",
-  "extensionKind": ["workspace"],
-  "activationEvents": ["onStartupFinished"],
+  "extensionKind": [
+    "workspace"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
   "contributes": {
     "configuration": {
       "title": "Update Copyright Year on Save",
@@ -21,5 +27,12 @@
       }
     }
   },
-  "scripts": { "test": "node --test test/*.test.js" }
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "package": "vsce package --allow-missing-repository --skip-license"
+  },
+  "icon": "c_logo.png",
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1"
+  }
 }

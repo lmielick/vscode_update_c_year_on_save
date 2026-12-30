@@ -1,0 +1,25 @@
+{
+  "name": "update-copyright-year-on-save",
+  "displayName": "Update Copyright Year on Save",
+  "description": "Updates the copyright year in the file header when the file is saved.",
+  "version": "0.0.1",
+  "publisher": "lm1",
+  "engines": { "vscode": "^1.75.0" },
+  "main": "./extension.js",
+  "extensionKind": ["workspace"],
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "configuration": {
+      "title": "Update Copyright Year on Save",
+      "properties": {
+        "updateCopyrightYear.enabled": {
+          "type": "boolean",
+          "default": true,
+          "scope": "resource",
+          "description": "Update the copyright year when a file is saved."
+        }
+      }
+    }
+  },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
